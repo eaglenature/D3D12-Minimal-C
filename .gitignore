@@ -22,6 +22,7 @@ Release/
 build/
 test/build/
 temp/
+tmp/
 
 # Project files
 .cproject
